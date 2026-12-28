@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sameeksha Gopawar, final-year Artificial Intelligence & Machine Learning student. Explore projects in retrieval-augmented generation, NLP and business automation.">
+<meta name="theme-color" content="#1c1c24">
+<title>Sameeksha Gopawar — AI & Machine Learning Portfolio</title>
+<style>
+:root{--ink:#25242c;--muted:#5c5c6a;--purple:#7556bd;--lavender:#cbb9f4;--dark:#1c1c24;--paper:#f6f6f9;--line:#dfdfe7;--white:#fff;--radius:12px;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Inter",Aptos,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #a98cea;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:650;line-height:1.14;letter-spacing:-.035em}p{color:var(--muted)}.wrap{max-width:var(--max);width:calc(100% - 96px);margin:0 auto}.top{background:var(--dark);color:white;border-bottom:1px solid #393841;position:sticky;top:0;z-index:3}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0;font-weight:650;letter-spacing:-.03em}.monogram{width:35px;height:35px;border:1px solid #80768f;display:grid;place-items:center;font-weight:650;font-size:14px;letter-spacing:.03em;color:var(--lavender);border-radius:8px}.nav ul{display:flex;align-items:center;gap:26px;list-style:none;margin:0;padding:0;font-size:14px;color:#cfcdd6}.nav ul a:hover{color:white}.nav-cta{font-size:14px;font-weight:600;border:1px solid #716780;padding:8px 16px;border-radius:7px;color:var(--lavender);white-space:nowrap}.nav-cta:hover{background:#35303f}
+.hero{background:radial-gradient(ellipse at 97% -40%,#393148 0,transparent 55%),var(--dark);color:white;padding:88px 0 84px}.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(230px,.8fr);gap:76px;align-items:center}.hero h1{font-size:clamp(44px,5.6vw,80px);font-weight:650;letter-spacing:-.065em;line-height:1.01;margin:12px 0 22px}.eyebrow{font-size:13px;letter-spacing:.11em;text-transform:uppercase;font-weight:650;color:var(--lavender)}.hero .lede{font-size:18px;max-width:640px;color:#d2cfda;line-height:1.7}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.hero .actions{margin-top:30px}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:10px 18px;font-size:14px;line-height:1.4;font-weight:650;border-radius:7px;border:1px solid var(--line);transition:background .18s,border .18s,transform .18s;white-space:normal;text-align:center;cursor:pointer}.btn:hover{transform:translateY(-1px);background:#eeeaf7;border-color:#b6a4dd}.btn-main{background:#d5c4f8;color:#241b37;border-color:#d5c4f8}.btn-main:hover{background:#e5d9fb;border-color:#e5d9fb}.btn-dark{border-color:#615b6a;color:#f1edf6;background:transparent}.btn-dark:hover{background:#393240;border-color:#9783ad}.hero-profiles{display:flex;flex-wrap:wrap;gap:22px;margin-top:23px;font-size:14px;color:#bfb9cc}.hero-profiles a:hover{color:#fff;text-decoration:underline}.hero-meta{border-left:1px solid #5a5266;padding:6px 0 6px 30px}.hero-meta dl{margin:0;display:grid;gap:22px}.hero-meta dt{font-size:13px;text-transform:uppercase;font-weight:650;letter-spacing:.08em;color:#b9afc9;margin:0 0 5px}.hero-meta dd{margin:0;line-height:1.45;font-size:17px;color:#f4f1fa;font-weight:500}.hero-meta dd .secondary{display:block;color:#bfb9cd;font-size:14px;margin-top:4px}
+.section{padding:64px 0;border-bottom:1px solid var(--line)}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 0 27px}.section-heading h2{font-size:clamp(30px,3vw,40px);letter-spacing:-.045em;line-height:1.1}.section-heading p{font-size:15px;max-width:430px}.project-list{display:grid;gap:16px}.project{display:grid;grid-template-columns:1.25fr .85fr;border:1px solid var(--line);background:white;border-radius:var(--radius);overflow:hidden}.project-copy{padding:28px 30px}.project-type{display:block;text-transform:uppercase;letter-spacing:.075em;font-size:12px;font-weight:700;color:var(--purple);margin-bottom:10px}.project h3{font-size:24px;letter-spacing:-.025em;margin-bottom:10px}.project p{font-size:16px;line-height:1.65}.tags{list-style:none;display:flex;gap:7px;flex-wrap:wrap;padding:0;margin:19px 0}.tags li{font-size:13px;line-height:1.35;color:#4c4859;background:#f2f1f6;border:1px solid #e8e5ef;border-radius:5px;padding:5px 9px;font-weight:550}.project-link{font-size:14px;font-weight:650;color:#6345aa;text-decoration:underline;text-underline-offset:4px}.project-link:hover{color:#40247c}.project-evidence{background:#f0eef5;border-left:1px solid #e1ddea;padding:28px;display:flex;flex-direction:column;justify-content:center;gap:13px}.evidence-label{font-size:13px;font-weight:650;color:#665884}.stat{font-size:40px;font-weight:650;line-height:1.05;letter-spacing:-.06em;color:#2d2441}.stat-note{font-size:14px;color:#55496a;line-height:1.4}.workflow{display:grid;gap:7px;margin:0;padding:0;list-style:none}.workflow li{position:relative;background:#faf9fc;border:1px solid #ded9e9;border-radius:6px;padding:9px 11px;font-size:14px;color:#4d445e;line-height:1.35}.workflow li:not(:last-child):after{content:"";position:absolute;height:8px;width:1px;background:#af9acb;bottom:-8px;left:23px}.bar-row{display:grid;grid-template-columns:1fr auto;gap:5px;font-size:13px;color:#514763;font-weight:600}.bar-track{grid-column:1/-1;height:8px;border-radius:6px;background:#ddd8e7;overflow:hidden}.bar-fill{height:100%;border-radius:6px;background:#a59bb6}.bar-fill.new{background:#8061bd}.evidence-title{font-size:21px;color:#2d2441;font-weight:650;letter-spacing:-.025em;line-height:1.25}
+.skills-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.skill-group{background:white;border:1px solid var(--line);border-radius:10px;padding:21px}.skill-group h3{font-size:17px;line-height:1.3;letter-spacing:-.02em;margin-bottom:11px}.skill-group ul{padding:0;list-style:none;margin:0;display:grid;gap:8px;color:var(--muted);font-size:15px}.familiar{margin-top:18px;font-size:14px;color:var(--muted)}.familiar strong{color:var(--ink)}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:32px}.plain-panel{border:1px solid var(--line);background:white;border-radius:10px;padding:22px 24px}.plain-panel h3{font-size:18px;letter-spacing:-.025em;margin:4px 0 8px}.entry{display:grid;gap:4px}.entry+.entry{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}.meta{font-size:14px;color:var(--purple);font-weight:650}.entry p{font-size:15px}.subheading{font-size:25px;margin:0 0 18px;letter-spacing:-.035em}.credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.credential-card{background:white;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}.badge-image{display:flex;align-items:center;justify-content:center;background:#f0edf6;border-bottom:1px solid var(--line);padding:14px;min-height:145px}.badge-image img{display:block;max-height:156px;width:100%;object-fit:contain}.credential-body{padding:17px 20px;display:flex;flex-direction:column;flex:1}.credential-body .issuer{font-size:13px;font-weight:650;color:#6b597d;margin-bottom:5px}.credential-body h3{font-size:17px;line-height:1.35;letter-spacing:-.02em;margin-bottom:18px}.credential-actions{display:flex;flex-wrap:wrap;gap:9px 16px;align-items:center;margin-top:auto;font-size:14px}.credential-actions a:not(.btn){color:#6345aa;text-decoration:underline;text-underline-offset:3px}.credential-actions .btn{padding:6px 10px;min-height:36px;font-size:13px}.scrum{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:15px;background:white;border:1px solid var(--line);padding:17px 20px;border-radius:10px}.scrum h3{font-size:17px;margin:0 0 4px}.scrum p{font-size:14px}.scrum-note{font-size:13px;font-weight:500;color:var(--muted)}
+.contact-panel{border:1px solid #393742;background:var(--dark);color:white;border-radius:15px;padding:30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:32px;align-items:start}.contact-panel h2{font-size:34px;margin-bottom:12px}.contact-panel p{color:#c4bfce;font-size:15px}.contact-panel .btn-main{margin-top:20px}.contact-list{display:flex;flex-direction:column;gap:0}.contact-row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid #46434e}.contact-row:first-child{padding-top:0}.contact-row:last-child{border:0;padding-bottom:0}.contact-row b{display:block;font-size:13px;color:#c0b1df;font-weight:650;margin-bottom:3px}.contact-row a:not(.btn){display:block;color:#fff;font-size:15px;overflow-wrap:anywhere}.contact-row a:not(.btn):hover{text-decoration:underline}.contact-row .btn{padding:7px 10px;min-height:36px;font-size:13px;border-color:#6c627c}.contact-panel .links-txt{display:block;margin-top:13px;font-size:14px;color:var(--lavender);text-decoration:underline;text-underline-offset:4px}.footer{padding:20px 0 28px;display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:14px;color:var(--muted)}.footer a{color:#6345aa;text-decoration:underline;text-underline-offset:4px}
+@keyframes enter{from{opacity:.6;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.hero-grid{animation:enter .45s ease-out}
+@media(max-width:1024px){.wrap{width:calc(100% - 56px)}.nav ul{gap:16px}.hero-grid{gap:36px}.skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:64px 0}.project-copy,.project-evidence{padding:24px}.contact-panel{grid-template-columns:1fr}.credential-body{padding:16px}}
+@media(max-width:760px){html{scroll-padding-top:115px}.wrap{width:calc(100% - 36px)}.nav{flex-wrap:wrap;min-height:auto;gap:12px;padding:12px 0}.nav ul{order:3;width:100%;font-size:13px;gap:19px;overflow-x:auto;white-space:nowrap;padding:5px 0 1px;scrollbar-width:thin}.nav ul li{flex-shrink:0}.nav-cta{font-size:13px;padding:7px 12px}.brand{font-size:15px}.monogram{width:31px;height:31px}.hero{padding:45px 0}.hero-grid{grid-template-columns:1fr;gap:29px}.hero h1{font-size:clamp(44px,9.5vw,64px)}.hero .lede{font-size:17px}.hero-meta{border-left:0;border-top:1px solid #5a5266;padding:23px 0 0}.hero-meta dl{grid-template-columns:1fr 1fr;gap:17px}.hero-meta dd{font-size:15px}.hero-meta dd .secondary{font-size:13px}.section{padding:43px 0}.section-heading{display:block;margin-bottom:20px}.section-heading p{margin-top:9px}.project{grid-template-columns:1fr}.project-copy,.project-evidence{padding:20px}.project-evidence{border-left:0;border-top:1px solid #e1ddea}.project h3{font-size:23px}.two-col{grid-template-columns:1fr;gap:24px}.credential-grid{grid-template-columns:1fr}.badge-image{min-height:0}.badge-image img{max-height:210px}.credential-body{padding:20px}.scrum{align-items:flex-start;flex-direction:column;gap:6px}.contact-panel{padding:21px;gap:24px}.contact-panel h2{font-size:30px}.contact-row{gap:8px}.contact-row .btn{font-size:12px;max-width:125px;white-space:normal}.contact-row a:not(.btn){font-size:14px}}
+@media(max-width:420px){.skills-grid{grid-template-columns:1fr}.hero-meta dl{grid-template-columns:1fr}.hero .actions{gap:8px}.hero .actions .btn{padding:10px 14px}.brand{gap:8px}.contact-row{grid-template-columns:1fr}.contact-row .btn{max-width:none;width:fit-content}.footer{font-size:13px}.top .nav-cta{padding:6px 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#home"><span class="monogram" aria-hidden="true">SG</span>Sameeksha Gopawar</a>
+    <ul><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#credentials">Credentials</a></li></ul>
+    <a class="nav-cta" href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Artificial Intelligence &amp; Machine Learning</div>
+   <h1>Sameeksha<br>Gopawar.</h1>
+   <p class="lede">Final-year B.Tech student developing practical AI solutions in retrieval-augmented generation, natural language processing and business automation. Interested in AI/ML engineering internships and collaborative projects.</p>
+   <div class="actions"><a class="btn btn-main" href="#projects">Explore projects</a><a class="btn btn-dark" href="Sameeksha-Gopawar.pdf" download>Download résumé</a></div>
+   <div class="hero-profiles"><a href="https://github.com/SameekshaGopawar" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/sameeksha-gopawar-184015336" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:sameekshagopawar13@gmail.com">Email</a></div>
+  </div>
+  <aside class="hero-meta" aria-label="Academic profile">
+   <dl><div><dt>Education</dt><dd>B.Tech, AI &amp; ML<span class="secondary">Geethanjali College of Engineering and Technology</span></dd></div><div><dt>Graduation</dt><dd>2027</dd></div><div><dt>Technical focus</dt><dd>GenAI · NLP · Machine Learning</dd></div></dl>
+  </aside>
+ </div>
+</section>
+<section class="section" id="projects">
+ <div class="wrap">
+  <div class="section-heading"><h2>Selected projects</h2><p>Applied AI systems with documented methods and project repositories.</p></div>
+  <div class="project-list">
+   <article class="project">
+    <div class="project-copy"><span class="project-type">Generative AI · Education</span><h3>AI/ML Engineering Tutor</h3><p>Built a retrieval-augmented learning assistant that draws from a curated AI/ML knowledge base. It supports semantic search, structured explanations, prerequisite guidance, quizzes and related-topic recommendations.</p>
+     <ul class="tags"><li>Python</li><li>FAISS</li><li>Sentence Transformers</li><li>GPT-4o-mini</li><li>Streamlit</li></ul><a class="project-link" href="https://github.com/SameekshaGopawar/ai-ml-tutor-chatbot" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+    </div>
+    <div class="project-evidence"><span class="evidence-label">Knowledge base</span><div class="stat">36 topics</div><p class="stat-note">Curated AI/ML learning material</p><ol class="workflow" aria-label="Retrieval workflow"><li>Student question</li><li>Semantic retrieval with FAISS</li><li>LLM-powered explanation</li></ol></div>
+   </article>
+   <article class="project">
+    <div class="project-copy"><span class="project-type">Machine learning · Automation</span><h3>AI-Powered Lead-to-Quote System</h3><p>Developed a system that translates customer requirements into customized business quotations. Compared TF-IDF + SVM with Sentence Transformer embeddings, and automated lead validation, scoring, price and timeline estimation.</p>
+     <ul class="tags"><li>Python</li><li>Sentence Transformers</li><li>TF-IDF + SVM</li><li>Pandas</li><li>Streamlit</li></ul><a class="project-link" href="https://github.com/SameekshaGopawar/lead-to-quote" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+    </div>
+    <div class="project-evidence"><span class="evidence-label">Project classification accuracy</span><div class="stat">92.30%</div><p class="stat-note">+12.81 percentage points over the baseline</p>
+     <div class="bar-row"><span>TF-IDF + SVM</span><span>79.49%</span><div class="bar-track"><div class="bar-fill" style="width:79.49%"></div></div></div>
+     <div class="bar-row"><span>Sentence Transformer</span><span>92.30%</span><div class="bar-track"><div class="bar-fill new" style="width:92.30%"></div></div></div><p class="stat-note">Reported project evaluation</p>
+    </div>
+   </article>
+   <article class="project">
+    <div class="project-copy"><span class="project-type">Natural language processing · Analytics</span><h3>Corporate M&amp;A Tracker</h3><p>Created a news intelligence dashboard for identifying and visualizing corporate acquisition deals. Used NLP and zero-shot classification to extract relevant information from live news feeds.</p>
+     <ul class="tags"><li>Python</li><li>spaCy</li><li>Hugging Face</li><li>NewsAPI</li><li>Streamlit</li></ul><a class="project-link" href="https://github.com/SameekshaGopawar/corporate-ma-tracker" target="_blank" rel="noopener noreferrer">View GitHub repository</a>
+    </div>
+    <div class="project-evidence"><span class="evidence-label">News intelligence pipeline</span><div class="evidence-title">From news articles to structured deal information</div><ol class="workflow"><li>NewsAPI feeds</li><li>NLP &amp; zero-shot classification</li><li>M&amp;A dashboard</li></ol></div>
+   </article>
+  </div>
+ </div>
+</section>
+<section class="section" id="skills">
+ <div class="wrap"><div class="section-heading"><h2>Technical skills</h2></div>
+  <div class="skills-grid">
+   <div class="skill-group"><h3>Programming &amp; data</h3><ul><li>Python, Java, SQL</li><li>NumPy &amp; Pandas</li><li>MySQL</li></ul></div>
+   <div class="skill-group"><h3>ML &amp; deep learning</h3><ul><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>spaCy</li></ul></div>
+   <div class="skill-group"><h3>Generative AI &amp; NLP</h3><ul><li>RAG &amp; FAISS</li><li>Sentence Transformers</li><li>Hugging Face</li><li>LangChain &amp; OpenAI APIs</li></ul></div>
+   <div class="skill-group"><h3>Developer tools</h3><ul><li>Git &amp; GitHub</li><li>Jupyter Notebook</li><li>Streamlit</li></ul></div>
+  </div><p class="familiar"><strong>Basic familiarity:</strong> Microsoft Azure, n8n, Jira, neural networks and AI-assisted coding.</p>
+ </div>
+</section>
+<section class="section" id="education">
+ <div class="wrap two-col">
+  <div><h2 class="subheading">Education</h2><div class="plain-panel"><div class="entry"><span class="meta">Expected graduation · 2027</span><h3>B.Tech in Artificial Intelligence &amp; Machine Learning</h3><p>Geethanjali College of Engineering and Technology</p><p>CGPA: 7.3/10</p></div><div class="entry"><h3>FIITJEE Junior College</h3><p>Intermediate · 91.9%</p></div></div></div>
+  <div id="leadership"><h2 class="subheading">Leadership &amp; teamwork</h2><div class="plain-panel"><div class="entry"><span class="meta">Team Lead</span><h3>Geenovate Hackathon</h3><p>Coordinated team responsibilities and helped plan the technical approach.</p></div><div class="entry"><span class="meta">Participant</span><h3>She Solve</h3><p>Collaborated with teammates to address problem statements under competition deadlines.</p></div></div></div>
+ </div>
+</section>
+<section class="section" id="credentials">
+ <div class="wrap">
+  <div class="section-heading"><h2>Certifications &amp; credentials</h2><p>Original badges and credential verification.</p></div>
+  <div class="credential-grid">
+   <article class="credential-card"><div class="badge-image"><img src="images/AI-Fluency-for-Students.jpg" alt="Actual AI Fluency for Students badge awarded to Sameeksha Gopawar" loading="lazy"></div><div class="credential-body"><span class="issuer">Claude Academy · Course badge</span><h3>AI Fluency for Students</h3><div class="credential-actions"><a href="https://academy.claude.com/verify/b93bc686c8911c32b784560783f11610" target="_blank" rel="noopener noreferrer">Verify</a><a class="btn" href="downloads/AI-Fluency-for-Students.pdf" download>Download PDF</a></div></div></article>
+   <article class="credential-card"><div class="badge-image"><img src="images/Teaching-AI-Fluency.jpg" alt="Actual Teaching AI Fluency badge awarded to Sameeksha Gopawar" loading="lazy"></div><div class="credential-body"><span class="issuer">Claude Academy · Course badge</span><h3>Teaching AI Fluency</h3><div class="credential-actions"><a href="https://academy.claude.com/verify/2990f16ea17cf4b0c6469e4005f6cef1" target="_blank" rel="noopener noreferrer">Verify</a><a class="btn" href="downloads/Teaching-AI-Fluency.pdf" download>Download PDF</a></div></div></article>
+   <article class="credential-card"><div class="badge-image"><img src="images/AI-Fluency-Framework-and-Foundations.jpg" alt="Actual AI Fluency Framework and Foundations badge awarded to Sameeksha Gopawar" loading="lazy"></div><div class="credential-body"><span class="issuer">Claude Academy · Course badge</span><h3>AI Fluency: Framework and Foundations</h3><div class="credential-actions"><a href="https://academy.claude.com/verify/a54179dc47bd23baf7637bc958ce1e9a" target="_blank" rel="noopener noreferrer">Verify</a><a class="btn" href="downloads/AI-Fluency-Framework-and-Foundations.pdf" download>Download PDF</a></div></div></article>
+  </div>
+  <div class="scrum"><div><h3>Scrum Fundamentals Certified</h3><p>SCRUMstudy</p></div></div>
+ </div>
+</section>
+<section class="section" id="contact"><div class="wrap"><div class="contact-panel">
+ <div><h2>Let's connect.</h2><p>Open to AI/ML internships and collaborative opportunities.</p><a class="btn btn-main" href="downloads/Sameeksha-Gopawar-Portfolio-Pack.zip" download>Download portfolio pack (ZIP)</a></div>
+ <div class="contact-list">
+  <div class="contact-row"><div><b>Email</b><a href="mailto:sameekshagopawar13@gmail.com">sameekshagopawar13@gmail.com</a></div><a class="btn btn-dark" href="downloads/Sameeksha-Gopawar.vcf" download>Save contact card</a></div>
+  <div class="contact-row"><div><b>GitHub</b><a href="https://github.com/SameekshaGopawar" target="_blank" rel="noopener noreferrer">@SameekshaGopawar</a></div></div>
+  <div class="contact-row"><div><b>LinkedIn</b><a href="https://www.linkedin.com/in/sameeksha-gopawar-184015336" target="_blank" rel="noopener noreferrer">Sameeksha Gopawar</a></div></div>
+ </div>
+</div></div></section>
+</main>
+<footer class="wrap footer"><span>© Sameeksha Gopawar</span><a href="#home">Back to top</a></footer>
+</body>
+</html>
